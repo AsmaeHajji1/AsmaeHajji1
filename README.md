@@ -12,11 +12,11 @@
 
 ## 🧭 À propos
 
-Je développe des applications web full-stack et je m’intéresse particulièrement à l’IA appliquée (LLMs, RAG, embeddings).
+Je développe des applications web full-stack .
 
 - 🎓 Master 1 à l’ESISA, Fès (2026 – 2027)
 - 💼 Stage Full-Stack chez Marjane Fès Agdal (été 2026)
-- 📍 Fès, Maroc
+
 
 ## 🚀 Projets principaux
 
