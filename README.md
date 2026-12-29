@@ -25,7 +25,6 @@ Je développe des applications web full-stack .
 | **Dalil Al Mouwatin** | Assistant juridique IA sur le code de la route marocain | FastAPI, Next.js, RAG, ChromaDB, PostgreSQL |
 | **Marjane Shop** | E-commerce avec espaces utilisateur et agent, gestion des rôles | React, Vite, FastAPI, PostgreSQL, JWT |
 | **Maghreb Travel** | Plateforme de réservation pour la CAN | JavaScript, Node.js, MongoDB |
-| **ASLY SHOES** | Site e-commerce | JavaScript, PHP, MySQL |
 
 ## 🛠️ Compétences
 
